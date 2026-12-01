@@ -189,6 +189,11 @@ simon:
       add-calificacion-reserva-cs: http://rerun.com.co:10182/vayacar/addCalificacionReservaCS
       add-reporte-cancelacion-cs: http://rerun.com.co:10182/vayacar/addReporteCancelacionCS
       registrar-tc: http://rerun.com.co:10182/vayacar/registrarTC
+    promotec:
+      poliza-cedula: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/PolizaPorCedula
+      poliza-placa: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/PolizaPorPlaca
+      descarga-soat: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/DescargaDocumentosSimon
+      descarga-poliza: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/DescargaPoliza
 
 audit:
   s3:
