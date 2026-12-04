@@ -161,6 +161,8 @@ simon:
       consultar-linea: https://apipro.agentemotor.com/seguros/co/vehicles/consultar/lista-ref-abr
       consultar-marcas: https://apipro.agentemotor.com/seguros/co/vehicles/consultar/lista-marcas
       geozonas-co: https://apipro.agentemotor.com/seguros/geozone/co/
+      comparative-pdf: https://apipro.agentemotor.com/app/co/customers/get_pdf
+      update-view-status: https://quotations.agentemotor.com/app/co/customers/update_view_status
 
     carsharing:
       val-usuario-eq-car-sharing: http://rerun.com.co:10182/vayacar/ValUsuarioEqCarSharing
