@@ -12,7 +12,7 @@ import lombok.extern.slf4j.Slf4j;
 public class SpringCamelGatewayApplication {
 
 	public static void main(String[] args) {
-		log.info("Version 04 Dic 2026 08:43");
+		log.info("Version 10 Dic 2026 16:02");
 		SpringApplication.run(SpringCamelGatewayApplication.class, args);
 	}
 
