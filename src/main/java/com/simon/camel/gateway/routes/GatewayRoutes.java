@@ -18,6 +18,10 @@ public class GatewayRoutes extends RouteBuilder {
     @Value("${netty.max-header-size:32768}")
     private int nettyMaxHeaderSize;
 
+    // Tamaño máximo del body aceptado por Netty (defecto de Camel: 1 MB -> HTTP 413). Aquí: 20 MB
+    @Value("${netty.max-content-length:20971520}")
+    private long nettyMaxContentLength;
+
 	@Override
     public void configure() throws Exception {
         
@@ -28,6 +32,7 @@ public class GatewayRoutes extends RouteBuilder {
             .port(nettyPort)      // Puerto dedicado para el tráfico de alta velocidad
             .contextPath(nettyContextPath)
             .endpointProperty("maxHeaderSize", String.valueOf(nettyMaxHeaderSize))
+            .endpointProperty("chunkedMaxContentLength", String.valueOf(nettyMaxContentLength))
             .bindingMode(RestBindingMode.auto);
     }
 }
