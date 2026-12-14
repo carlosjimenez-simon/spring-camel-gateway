@@ -2,7 +2,7 @@
 
 # Configuración de variables
 IMAGE_NAME="simonmovilidad/camel-gateway"
-TAG="1.1.0-prod"
+TAG="1.2.0-prod"
 FULL_IMAGE_PATH="$IMAGE_NAME:$TAG"
 
 echo "🚀 Iniciando proceso de despliegue para $FULL_IMAGE_PATH..."
