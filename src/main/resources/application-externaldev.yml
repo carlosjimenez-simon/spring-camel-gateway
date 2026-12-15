@@ -107,8 +107,8 @@ simon:
       #Modulo Firma Digital
       firma-digital: https://developer-portal-sbx.bdf.com.co:5555/gateway/FirmaDigital/1.0/Save
     promotec:
-      poliza-cedula: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/PolizaPorCedula
-      poliza-placa: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/PolizaPorPlaca
+      poliza-cedula: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/PolizaPorCedulaSimon
+      poliza-placa: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/PolizaPorPlacaSimon
       descarga-soat: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/DescargaDocumentosSimon
       descarga-poliza: https://qaservicios.promotec.com.co/ApiDatosMPM/Api/Mpm/DescargaPoliza
 
