@@ -32,7 +32,7 @@ public class GoogleSheetAuthStrategy implements IRestSecurityStrategy {
     private static final Pattern SPREADSHEET_ID_PATTERN = Pattern.compile("docs\\.google\\.com/spreadsheets/d/([^/]+)");
 
     private static final String DEFAULT_PROXY_BASE_URL = "https://sheets.googleapis.com/v4";
-    private static final int MAX_ROWS_SCAN = 1000;
+    private static final int MAX_ROWS_SCAN = 100000;
 
     @Autowired
     private AmazonSecretsService _secretsService;
