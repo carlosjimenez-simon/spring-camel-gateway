@@ -390,6 +390,11 @@ public class GenericRestRoutes extends RouteBuilder {
                 // Camel necesita.
                 .marshal().json(JsonLibrary.Jackson)
 
+                // === 4.1 CIFRADO OPCIONAL DEL PAYLOAD (SBS) ===
+                // No-op salvo que SBSAuthStrategy active la property SbsEncryptEnabled.
+                // Envuelve el JSON serializado en {key, iv, data} (AES-256 + RSA-2048).
+                .process("sbsEncryptProcessor")
+
                 .log("📤 JSON enviado al Backend para [${header.organizacion}/${header.operacion}]: ${body}")
 
                 // === 5. LIMPIEZA DE HEADERS PRESERVANDO EL CAMELHTTPQUERY ===
