@@ -419,7 +419,7 @@ public class GenericRestRoutes extends RouteBuilder {
                 .failureRateThreshold(50.0f)
                 .waitDurationInOpenState(60)
                 .timeoutEnabled(true)
-                .timeoutDuration(15000)
+                .timeoutDuration(30000)
                 .bulkheadEnabled(true)
                 .bulkheadMaxConcurrentCalls(200)
                 .end()
